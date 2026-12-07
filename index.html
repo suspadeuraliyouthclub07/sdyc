@@ -1,33 +1,102 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ne">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>sdyc</title>
+  <title>Kalsu Patiali Youth Club</title>
   <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: system-ui, -apple-system, sans-serif;
-      max-width: 720px;
-      margin: 4rem auto;
-      padding: 0 1.5rem;
-      line-height: 1.6;
-      color: #1f2937;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: linear-gradient(180deg, #0b2545 0%, #13315c 50%, #f1f5f9 50%, #f1f5f9 100%);
+      color: #1e293b;
+      min-height: 100vh;
+      padding: 2rem 1rem 3rem;
     }
-    h1 { margin-bottom: 0.5rem; }
-    .badge {
+    .wrap { max-width: 700px; margin: 0 auto; }
+    .card {
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 2rem 1.5rem;
+      text-align: center;
+      box-shadow: 0 14px 35px rgba(11, 37, 69, 0.18);
+      border-top: 6px solid #facc15;
+    }
+    .logo {
+      width: 165px;
+      height: 165px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin: 0 auto 1.2rem;
+      display: block;
+      border: 4px solid #1d4ed8;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+    .tag {
       display: inline-block;
-      background: #eef2ff;
-      color: #3730a3;
-      padding: 0.25rem 0.6rem;
+      background: #fef9c3;
+      color: #854d0e;
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 0.35rem 0.9rem;
       border-radius: 999px;
-      font-size: 0.875rem;
-      font-weight: 600;
+      margin-bottom: 0.8rem;
+    }
+    h1 { font-size: 1.75rem; color: #0b2545; margin-bottom: 0.35rem; }
+    .sub { font-size: 0.98rem; font-weight: 600; color: #1d4ed8; margin-bottom: 0.5rem; }
+    .place { color: #475569; font-size: 0.95rem; margin-bottom: 1.5rem; }
+    .about {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 1.2rem;
+      text-align: left;
+      line-height: 1.7;
+      margin-bottom: 1.6rem;
+    }
+    .about h2 { font-size: 1.08rem; color: #0b2545; margin-bottom: 0.4rem; }
+    .btn {
+      display: inline-block;
+      background: #1877f2;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 0.9rem 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(24, 119, 242, 0.32);
+    }
+    .footer {
+      text-align: center;
+      margin-top: 1.6rem;
+      font-size: 0.85rem;
+      color: #64748b;
     }
   </style>
 </head>
 <body>
-  <span class="badge">sdyc</span>
-  <h1>Welcome to my website</h1>
-  <p>This site is hosted with GitHub Pages from the <code>46parbat-ship-it/sdyc</code> repository.</p>
+  <div class="wrap">
+    <div class="card">
+      <img src="logo.png" alt="Club Logo" class="logo" />
+      <div class="tag">PLAY • UNITE • GROW</div>
+      <h1>Kalsu Patiali Youth Club</h1>
+      <p class="sub">Suspa Deurali Youth Club • ESTD. 2079</p>
+      <p class="place">📍 Suspa Deurali, Dolakha</p>
+
+      <div class="about">
+        <h2>हाम्रो बारेमा</h2>
+        <p>
+          खेलकुद, एकता र समाज विकासमा युवाहरूलाई अघि बढाउने उद्देश्यसहित हाम्रो क्लबको आधिकारिक पेजमा यहाँहरूलाई स्वागत छ। नयाँ कार्यक्रम र अपडेटका लागि हाम्रो फेसबुक पेजमा जोडिनुहोस्।
+        </p>
+      </div>
+
+      <a class="btn" href="https:/https://www.facebook.com/share/1BF1kUtYKc/?mibextid=wwXIfr/www.facebook.com/" target="_blank" rel="noopener noreferrer">
+        📘 Kalsu Patiali Youth Club (Facebook)
+      </a>
+    </div>
+
+    <div class="footer">
+      © 2026 Kalsu Patiali Youth Club • Hosted on GitHub Pages
+    </div>
+  </div>
 </body>
 </html>
