@@ -1,102 +1,319 @@
+
 <!DOCTYPE html>
-<html lang="ne">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Suspa Deurali Youth Club</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102b22">
+  <meta name="description" content="Suspa Deurali FC - Community Youth & Sports Club, established in 2079 BS in Suspa Deurali, Dolakha, Nepal.">
+  <title>SUSPA DEURALI FC | Community Youth & Sports Club</title>
+
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
-      background: linear-gradient(180deg, #0b2545 0%, #13315c 50%, #f1f5f9 50%, #f1f5f9 100%);
-      color: #1e293b;
-      min-height: 100vh;
-      padding: 2rem 1rem 3rem;
+      font-family: Arial, sans-serif;
+      background: #f5f7f4;
+      color: #20342b;
+      line-height: 1.6;
     }
-    .wrap { max-width: 700px; margin: 0 auto; }
-    .card {
-      background: #ffffff;
-      border-radius: 20px;
-      padding: 2rem 1.5rem;
+
+    header {
+      background: #102b22;
+      color: white;
       text-align: center;
-      box-shadow: 0 14px 35px rgba(11, 37, 69, 0.18);
-      border-top: 6px solid #facc15;
+      padding: 18px 15px;
+      border-bottom: 4px solid #d6a83d;
     }
+
     .logo {
-      width: 165px;
-      height: 165px;
-      object-fit: cover;
+      width: 90px;
+      height: 90px;
+      margin: 0 auto 12px;
+      border: 2px solid #d6a83d;
       border-radius: 50%;
-      margin: 0 auto 1.2rem;
-      display: block;
-      border: 4px solid #1d4ed8;
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 25px;
+      font-weight: bold;
+      color: #f2ce76;
+      background: #1b4032;
     }
-    .tag {
-      display: inline-block;
-      background: #fef9c3;
-      color: #854d0e;
-      font-weight: 700;
-      font-size: 0.85rem;
-      padding: 0.35rem 0.9rem;
-      border-radius: 999px;
-      margin-bottom: 0.8rem;
+
+    header h1 {
+      font-size: clamp(25px, 5vw, 42px);
+      letter-spacing: 2px;
     }
-    h1 { font-size: 1.75rem; color: #0b2545; margin-bottom: 0.35rem; }
-    .sub { font-size: 0.98rem; font-weight: 600; color: #1d4ed8; margin-bottom: 0.5rem; }
-    .place { color: #475569; font-size: 0.95rem; margin-bottom: 1.5rem; }
-    .about {
-      background: #f8fafc;
-      border: 1px solid #e2e8f0;
-      border-radius: 14px;
-      padding: 1.2rem;
-      text-align: left;
-      line-height: 1.7;
-      margin-bottom: 1.6rem;
+
+    header p {
+      color: #f2ce76;
+      font-size: 14px;
+      letter-spacing: 1px;
     }
-    .about h2 { font-size: 1.08rem; color: #0b2545; margin-bottom: 0.4rem; }
+
+    nav {
+      background: #183c2e;
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #f2ce76;
+    }
+
+    .hero {
+      min-height: 390px;
+      padding: 90px 20px;
+      text-align: center;
+      color: white;
+      background:
+        linear-gradient(rgba(9, 32, 23, .82), rgba(9, 32, 23, .88)),
+        linear-gradient(135deg, #285943, #102b22);
+    }
+
+    .hero h2 {
+      font-size: clamp(30px, 6vw, 48px);
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 0 auto 25px;
+      font-size: 17px;
+    }
+
+    .est {
+      color: #f2ce76;
+      font-weight: bold;
+      margin-bottom: 12px;
+      letter-spacing: 2px;
+    }
+
     .btn {
       display: inline-block;
-      background: #1877f2;
-      color: #ffffff;
+      background: #d6a83d;
+      color: #102b22;
+      padding: 12px 25px;
+      border-radius: 6px;
       text-decoration: none;
-      font-weight: 700;
-      padding: 0.9rem 1.5rem;
-      border-radius: 12px;
-      box-shadow: 0 6px 16px rgba(24, 119, 242, 0.32);
+      font-weight: bold;
+      margin: 6px;
     }
-    .footer {
+
+    .btn:hover {
+      background: #f2ce76;
+    }
+
+    section {
+      padding: 55px 20px;
+      max-width: 1050px;
+      margin: auto;
+    }
+
+    section h2 {
       text-align: center;
-      margin-top: 1.6rem;
-      font-size: 0.85rem;
-      color: #64748b;
+      color: #183c2e;
+      font-size: 28px;
+      margin-bottom: 25px;
+    }
+
+    .about {
+      text-align: center;
+      max-width: 800px;
+      margin: auto;
+      font-size: 17px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px 18px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 3px 12px rgba(0,0,0,.07);
+      border-bottom: 3px solid #d6a83d;
+    }
+
+    .card .emoji {
+      font-size: 35px;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      color: #183c2e;
+      margin-bottom: 8px;
+    }
+
+    .nepali {
+      background: #e9efe9;
+      max-width: none;
+      text-align: center;
+    }
+
+    .nepali p {
+      max-width: 800px;
+      margin: auto;
+      font-size: 18px;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    footer {
+      background: #102b22;
+      color: white;
+      text-align: center;
+      padding: 25px 15px;
+      font-size: 14px;
+    }
+
+    footer span {
+      color: #f2ce76;
+    }
+
+    @media (max-width: 600px) {
+      nav a {
+        margin: 0 6px;
+        font-size: 12px;
+      }
+
+      .hero {
+        min-height: 340px;
+        padding: 70px 15px;
+      }
     }
   </style>
 </head>
-<body>
-  <div class="wrap">
-    <div class="card">
-      <img src="logo.png" alt="Club Logo" class="logo" />
-      <div class="tag">PLAY • UNITE • GROW</div>
-      <h1>Suspa Deurali Youth Club</h1>
-      <p class="sub">Suspa Deurali Youth Club • ESTD. 2079</p>
-      <p class="place">📍 Suspa Deurali, Dolakha</p>
 
-      <div class="about">
-        <h2>हाम्रो बारेमा</h2>
-        <p>
-          खेलकुद, एकता र समाज विकासमा युवाहरूलाई अघि बढाउने उद्देश्यसहित हाम्रो क्लबको आधिकारिक पेजमा यहाँहरूलाई स्वागत छ। नयाँ कार्यक्रम र अपडेटका लागि हाम्रो फेसबुक पेजमा जोडिनुहोस्।
-        </p>
+<body>
+
+  <header>
+    <div class="logo">SD</div>
+    <h1>SUSPA DEURALI FC</h1>
+    <p>COMMUNITY YOUTH & SPORTS CLUB</p>
+    <p>ESTABLISHED 2079 B.S.</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#activities">Activities</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="hero" id="home">
+    <div class="est">PLAY • UNITE • GROW</div>
+    <h2>Welcome to Suspa Deurali FC</h2>
+    <p>
+      Together for a Better Tomorrow.
+      Building unity, encouraging sports and creating
+      positive change in our community.
+    </p>
+    <a class="btn"
+       href="https://www.facebook.com/share/1BF1kUtYKc/?mibextid=wwXIfr"
+       target="_blank"
+       rel="noopener noreferrer">
+      Visit Our Facebook
+    </a>
+  </div>
+
+  <section id="about">
+    <h2>About Our Club</h2>
+    <div class="about">
+      <p>
+        Suspa Deurali FC is a community youth and sports club
+        established in 2079 B.S. in Suspa Deurali, Dolakha, Nepal.
+        Our mission is to bring young people together through
+        sports, social service, cultural activities and community
+        development.
+      </p>
+    </div>
+  </section>
+
+  <section id="activities">
+    <h2>Our Activities</h2>
+
+    <div class="cards">
+      <div class="card">
+        <div class="emoji">⚽</div>
+        <h3>Sports & Football</h3>
+        <p>Promoting teamwork, fitness and sportsmanship among youth.</p>
       </div>
 
-      <a class="btn" href="https:www.facebook.com/share/1BF1kUtYKc/?mibextid=wwXIfr/www.facebook.com/" target="_blank" rel="noopener noreferrer">
-        📘 Sushpa Deurali Youth Club (Facebook)
-      </a>
-    </div>
+      <div class="card">
+        <div class="emoji">🤝</div>
+        <h3>Social Service</h3>
+        <p>Working together for a helpful and stronger community.</p>
+      </div>
 
-    <div class="footer">
-      © 2026 Kalsu Patiali Youth Club • Hosted on GitHub Pages
+      <div class="card">
+        <div class="emoji">🎭</div>
+        <h3>Culture & Festivals</h3>
+        <p>Supporting cultural programs, traditions and local festivals.</p>
+      </div>
+
+      <div class="card">
+        <div class="emoji">🏔️</div>
+        <h3>Village Development</h3>
+        <p>Encouraging youth participation in local development.</p>
+      </div>
     </div>
-  </div>
+  </section>
+
+  <section class="nepali">
+    <h2>हाम्रो उद्देश्य</h2>
+    <p>
+      खेलकुद, एकता र समाज विकासमा युवाहरूलाई अघि बढाउँदै
+      सकारात्मक र समृद्ध समुदाय निर्माण गर्नु हाम्रो मुख्य उद्देश्य हो।
+      युवाहरूको सहभागिता, सहयोग र एकताबाट हामी राम्रो भविष्य निर्माण
+      गर्न प्रतिबद्ध छौँ।
+    </p>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Connect With Us</h2>
+    <p>Suspa Deurali, Dolakha, Nepal</p>
+    <p>Follow our Facebook page for club news and updates.</p>
+    <a class="btn"
+       href="https://www.facebook.com/share/1BF1kUtYKc/?mibextid=wwXIfr"
+       target="_blank"
+       rel="noopener noreferrer">
+      Facebook Page
+    </a>
+  </section>
+
+  <footer>
+    <p><span>SUSPA DEURALI FC</span></p>
+    <p>Community Youth & Sports Club | ESTD. 2079 B.S.</p>
+    <p>© 2026 Suspa Deurali FC. All Rights Reserved.</p>
+    <p>PLAY • UNITE • GROW</p>
+  </footer>
+
 </body>
 </html>
